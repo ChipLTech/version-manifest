@@ -1,53 +1,59 @@
 {
-  "generated_at": "2026-10-26T07:44:17Z",
+  "generated_at": "2026-12-24T02:23:21Z",
   "repos": {
-    "DLC-Kernel-Driver": {
-      "latest_sha": "25bb70b8d8fc1697a907a04124b143f84f3ad8fa",
+    "CLsim": {
+      "latest_sha": "4f0f4558f25bd00b2f5d7df56ddd5d6169ae94f0",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-10-22T01:36:05Z"
+      "updated_at": "2026-12-24T02:23:21Z"
+    },
+    "DLC-Kernel-Driver": {
+      "latest_sha": "440dae429a7fd125d25434720176599d85789d47",
+      "ref_name": "main",
+      "ref_type": "branch",
+      "updated_at": "2026-12-24T02:23:21Z"
     },
     "DLCSynapse": {
-      "latest_sha": "6799b5db873d1bac2c6847f613cde5fc50b887db",
+      "latest_sha": "c14b8b40f01fd958b764aec768f90ad910cd976a",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-10-26T01:41:48Z"
+      "updated_at": "2026-12-24T02:23:21Z"
     },
     "DLC_CL": {
-      "latest_sha": "ca3a0846f3227b8f93713e7e3712e70f2265cb54",
+      "latest_sha": "86babc1f97b63644309a1a0239b594440cbf7593",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-10-26T01:41:48Z"
+      "updated_at": "2026-12-24T02:23:21Z"
     },
     "DLC_Custom_Kernel": {
-      "latest_sha": "dcd5799ef8984d9cb542a8ec8c19eaddb7156c0c",
+      "latest_sha": "3f0da37797f76c5247e67d4f947bdefa07737dc3",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-10-26T06:55:20Z"
+      "updated_at": "2026-12-24T02:23:21Z"
     },
     "DLCsim": {
-      "latest_sha": "131c66eb052985c93263b6cb466f220eb8a524a1",
+      "latest_sha": "1b0504e28dc4739fb00d585e7f360d9737243ef3",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-10-23T01:37:20Z"
+      "updated_at": "2026-12-24T02:23:21Z"
     },
     "LLVM": {
-      "latest_sha": "2fb2abd9e629434fba8cc418572c905bef6ac09c",
+      "latest_sha": "7ce0e5d20a057599149abdad0a4b6928444cfc21",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-10-10T10:27:18Z"
+      "updated_at": "2026-12-24T02:23:21Z"
     },
     "pytorch": {
-      "latest_sha": "547a4dddaaa87593e99549813f72e0ea199ce573",
+      "latest_sha": "17c895e8530cab7284738ee2ba9ea9ac24773076",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-10-26T07:44:17Z"
+      "updated_at": "2026-12-24T02:23:21Z"
     },
     "vllm": {
-      "latest_sha": "0058d0d392e0555d1e92feb2fc599a1d661afeb2",
+      "latest_sha": "d9af2e9ffaf306ccaeaa501430009634eeb9ed96",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-09-28T06:57:12Z"
+      "updated_at": "2026-12-24T02:23:21Z"
     }
   },
   "schema_version": 1
