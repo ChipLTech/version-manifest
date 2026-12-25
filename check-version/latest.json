@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T03:21:48Z",
+  "generated_at": "2026-12-25T04:22:08Z",
   "repos": {
     "CLsim": {
       "latest_sha": "851e8c60e6bd4f5fded2475d01ebe16a6645046e",
@@ -14,10 +14,10 @@
       "updated_at": "2026-12-24T10:20:33Z"
     },
     "DLCSynapse": {
-      "latest_sha": "879e9c0f567d25e02c3acd8e54e169a541e2e034",
+      "latest_sha": "83d7a6548a673226692ee45ac73d125311d37137",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-24T07:20:22Z"
+      "updated_at": "2026-12-25T04:22:08Z"
     },
     "DLC_CL": {
       "latest_sha": "3c8253baaa6239592f16d772ca7b32e18474f554",
@@ -44,10 +44,10 @@
       "updated_at": "2026-12-24T02:23:21Z"
     },
     "pytorch": {
-      "latest_sha": "8b85813ac15c0f3d1764cae5ba856a6fb7010323",
+      "latest_sha": "f840eb8e9e69972bc895a8d7c35dcf652df2d2d8",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-24T03:21:50Z"
+      "updated_at": "2026-12-25T04:22:08Z"
     },
     "vllm": {
       "latest_sha": "d9af2e9ffaf306ccaeaa501430009634eeb9ed96",
