@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:20:24Z",
+  "generated_at": "2026-12-28T02:24:48Z",
   "repos": {
     "CLsim": {
       "latest_sha": "187cd44dcdfc17f2bdca863eda28fec427054718",
@@ -8,10 +8,10 @@
       "updated_at": "2026-12-28T01:20:24Z"
     },
     "DLC-Kernel-Driver": {
-      "latest_sha": "9cf62ffec5f201cfdfd6175796c5b3da4e46f16b",
+      "latest_sha": "99dfb2cd5d6fcc1a7d8eac1b837246c7e324bf91",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-25T10:19:48Z"
+      "updated_at": "2026-12-28T02:24:48Z"
     },
     "DLCSynapse": {
       "latest_sha": "9312f3f6024e0fdf53879c07d0ca26a10fd6dcb5",
@@ -20,10 +20,10 @@
       "updated_at": "2026-12-27T08:21:28Z"
     },
     "DLC_CL": {
-      "latest_sha": "11f9a909840b27fd78c55d2ca8ba9147a1566a9f",
+      "latest_sha": "f7c7dc7b7b8826fa538e053ebca64f5e5fa35c57",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-25T09:21:08Z"
+      "updated_at": "2026-12-28T02:24:48Z"
     },
     "DLC_Custom_Kernel": {
       "latest_sha": "b10bd8686765566651b85e9be15a8f8f24e98f6c",
