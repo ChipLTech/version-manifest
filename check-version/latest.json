@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:23:44Z",
+  "generated_at": "2026-12-29T10:20:25Z",
   "repos": {
     "CLsim": {
       "latest_sha": "2a1b97e4be729ff725aae58f6548b499e512694d",
@@ -26,10 +26,10 @@
       "updated_at": "2026-12-29T01:29:50Z"
     },
     "DLC_Custom_Kernel": {
-      "latest_sha": "a05af5f23265c43d21d4a458a3c8bbbc45943715",
+      "latest_sha": "26b116cccd7d4b3df4684d388eb9fd4f48d51458",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-29T08:23:44Z"
+      "updated_at": "2026-12-29T10:20:25Z"
     },
     "DLCsim": {
       "latest_sha": "1b0504e28dc4739fb00d585e7f360d9737243ef3",
@@ -44,10 +44,10 @@
       "updated_at": "2026-12-28T09:23:56Z"
     },
     "pytorch": {
-      "latest_sha": "0c1690269730b6bc67d7c7de0e713d250c2397d4",
+      "latest_sha": "4635e9d8f9806f285d42236f73b04566d949841c",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-29T08:23:44Z"
+      "updated_at": "2026-12-29T10:20:25Z"
     },
     "vllm": {
       "latest_sha": "d9af2e9ffaf306ccaeaa501430009634eeb9ed96",
