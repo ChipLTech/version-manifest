@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:29:50Z",
+  "generated_at": "2026-12-29T02:36:04Z",
   "repos": {
     "CLsim": {
       "latest_sha": "2a1b97e4be729ff725aae58f6548b499e512694d",
@@ -14,10 +14,10 @@
       "updated_at": "2026-12-28T09:23:56Z"
     },
     "DLCSynapse": {
-      "latest_sha": "1537e47953f8396a3a5fae988dc473593ec11263",
+      "latest_sha": "b2888073604275b2243663ece5c5bb9c1e6a9f58",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-28T10:19:59Z"
+      "updated_at": "2026-12-29T02:36:04Z"
     },
     "DLC_CL": {
       "latest_sha": "f73144afe30329baa98ac87b6ce4f9156f934526",
@@ -26,10 +26,10 @@
       "updated_at": "2026-12-29T01:29:50Z"
     },
     "DLC_Custom_Kernel": {
-      "latest_sha": "5deea39b87a1a005c03365e17485798ead66cd48",
+      "latest_sha": "481582bfde6dbcf40fdaa51af450328cfdd8890b",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-28T08:25:19Z"
+      "updated_at": "2026-12-29T02:36:04Z"
     },
     "DLCsim": {
       "latest_sha": "1b0504e28dc4739fb00d585e7f360d9737243ef3",
