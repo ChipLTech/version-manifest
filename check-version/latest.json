@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:19:47Z",
+  "generated_at": "2026-12-30T01:19:58Z",
   "repos": {
     "CLsim": {
       "latest_sha": "2a1b97e4be729ff725aae58f6548b499e512694d",
@@ -14,10 +14,10 @@
       "updated_at": "2026-12-28T09:23:56Z"
     },
     "DLCSynapse": {
-      "latest_sha": "7dc26d7cc0938af96a073712d3064483307f290e",
+      "latest_sha": "6a30fae39ac6f9b0e9e0403f92335f7e8766e494",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-29T17:19:47Z"
+      "updated_at": "2026-12-30T01:19:58Z"
     },
     "DLC_CL": {
       "latest_sha": "f73144afe30329baa98ac87b6ce4f9156f934526",
