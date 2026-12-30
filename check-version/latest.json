@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:22:35Z",
+  "generated_at": "2026-12-30T04:22:11Z",
   "repos": {
     "CLsim": {
       "latest_sha": "2a1b97e4be729ff725aae58f6548b499e512694d",
@@ -8,16 +8,16 @@
       "updated_at": "2026-12-28T11:19:49Z"
     },
     "DLC-Kernel-Driver": {
-      "latest_sha": "86e9222ecae22d02cfc50fb3af717c678e748ca4",
+      "latest_sha": "ecf3794e71182d30425510b9edb212b74af569b4",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-28T09:23:56Z"
+      "updated_at": "2026-12-30T04:22:11Z"
     },
     "DLCSynapse": {
-      "latest_sha": "d15570c0f80b6fedfd9b0fe4e65c5a2c1c8d1f43",
+      "latest_sha": "ddb4f5d22e05bd27b5fca45146bc809352eb8856",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-30T03:22:35Z"
+      "updated_at": "2026-12-30T04:22:11Z"
     },
     "DLC_CL": {
       "latest_sha": "f73144afe30329baa98ac87b6ce4f9156f934526",
@@ -26,10 +26,10 @@
       "updated_at": "2026-12-29T01:29:50Z"
     },
     "DLC_Custom_Kernel": {
-      "latest_sha": "2ef95c6394f16615d69121292bd9ecbce6722bb5",
+      "latest_sha": "09bcb1dad85fd55001c4563275064c69323c645f",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-29T16:20:49Z"
+      "updated_at": "2026-12-30T04:22:11Z"
     },
     "DLCsim": {
       "latest_sha": "1b0504e28dc4739fb00d585e7f360d9737243ef3",
@@ -44,10 +44,10 @@
       "updated_at": "2026-12-28T09:23:56Z"
     },
     "pytorch": {
-      "latest_sha": "4635e9d8f9806f285d42236f73b04566d949841c",
+      "latest_sha": "6d55301f2a587d88e8f0d3dbb987890116e08a96",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-29T10:20:25Z"
+      "updated_at": "2026-12-30T04:22:11Z"
     },
     "vllm": {
       "latest_sha": "d9af2e9ffaf306ccaeaa501430009634eeb9ed96",
