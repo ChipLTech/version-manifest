@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T10:19:50Z",
+  "generated_at": "2026-12-31T03:22:38Z",
   "repos": {
     "CLsim": {
-      "latest_sha": "2a1b97e4be729ff725aae58f6548b499e512694d",
+      "latest_sha": "36e465ebdd5b23dabfff23f85d5a409ec7e50885",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-28T11:19:49Z"
+      "updated_at": "2026-12-31T03:22:38Z"
     },
     "DLC-Kernel-Driver": {
       "latest_sha": "ae29cf71f3a85dca3ec028fcf624ab418c1a5283",
@@ -44,10 +44,10 @@
       "updated_at": "2026-12-28T09:23:56Z"
     },
     "pytorch": {
-      "latest_sha": "6d55301f2a587d88e8f0d3dbb987890116e08a96",
+      "latest_sha": "356a4ce453e76d28019a540cb505f1715278f357",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-30T04:22:11Z"
+      "updated_at": "2026-12-31T03:22:38Z"
     },
     "vllm": {
       "latest_sha": "d9af2e9ffaf306ccaeaa501430009634eeb9ed96",
