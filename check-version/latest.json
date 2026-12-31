@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:22:26Z",
+  "generated_at": "2026-12-31T06:29:14Z",
   "repos": {
     "CLsim": {
       "latest_sha": "36e465ebdd5b23dabfff23f85d5a409ec7e50885",
@@ -20,16 +20,16 @@
       "updated_at": "2026-12-30T10:19:50Z"
     },
     "DLC_CL": {
-      "latest_sha": "7b3bb3abcdb1c5e15b633769c932821201fc30b4",
+      "latest_sha": "e38581fba357e5f0557e21bb8f48b6b90d61b8b4",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-31T04:22:26Z"
+      "updated_at": "2026-12-31T06:29:14Z"
     },
     "DLC_Custom_Kernel": {
-      "latest_sha": "e6160bfd019692c1f2ea50eebcecce87e901542c",
+      "latest_sha": "c59c4c8fca21b75699f9dfe220d4c0c54ee7943a",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-30T07:20:47Z"
+      "updated_at": "2026-12-31T06:29:14Z"
     },
     "DLCsim": {
       "latest_sha": "1b0504e28dc4739fb00d585e7f360d9737243ef3",
@@ -38,10 +38,10 @@
       "updated_at": "2026-12-24T02:23:21Z"
     },
     "LLVM": {
-      "latest_sha": "0ea5c45f9baa87944aad6197f7816a1a03c6f115",
+      "latest_sha": "80851130b053bd6aa93cc680a517fcc21fab2cb8",
       "ref_name": "main",
       "ref_type": "branch",
-      "updated_at": "2026-12-28T09:23:56Z"
+      "updated_at": "2026-12-31T06:29:14Z"
     },
     "pytorch": {
       "latest_sha": "356a4ce453e76d28019a540cb505f1715278f357",
